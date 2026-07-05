@@ -1,0 +1,6 @@
+{
+  "name": "Shopify Video Hero Generator",
+  "description": "An interactive tool to design, customize, and generate copy-pasteable Custom Liquid and CSS for premium parallax Shopify video hero sections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
